@@ -67,3 +67,13 @@ graph TD
 - Host the dashboards on a **web platform** for real-time stakeholder access.  
 
 ---
+
+### 👤 Author  
+
+**Ayush Kumar**  
+📧 [ayushkumar16072003@gmail.com](mailto:ayushkumar16072003@gmail.com)  
+🔗 [LinkedIn](https://linkedin.com/in/ayyushhh) | [GitHub](https://github.com/ayyuuushh)  
+
+⭐ *If you found this project useful, consider starring it on GitHub!*  
+
+---
