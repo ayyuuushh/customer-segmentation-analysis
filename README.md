@@ -55,9 +55,9 @@ graph TD
 
 ### 📊 Insights Summary
 
--🏆 Top 10% of customers contributed over 40% of total revenue.
--⚠️ Churn-risk customers were identified through low purchase frequency and high recency scores.
--🎯 Insights from both Excel and Power BI dashboards supported targeted marketing campaigns and ROI optimization.
+🏆 Top 10% of customers contributed over 40% of total revenue.
+⚠️ Churn-risk customers were identified through low purchase frequency and high recency scores.
+🎯 Insights from both Excel and Power BI dashboards supported targeted marketing campaigns and ROI optimization.
 
 ---
 
