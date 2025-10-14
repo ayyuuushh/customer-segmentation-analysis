@@ -62,8 +62,8 @@ graph TD
 ---
 
 ### 🚀 Future Enhancements
--Automate RFM segmentation refresh using Python scripts or Power BI Dataflows.
--Integrate demographic and behavioral features for deeper customer clustering.
--Host the dashboards on a web platform for real-time stakeholder access.
+- Automate **RFM segmentation refresh** using Python scripts or Power BI Dataflows.  
+- Integrate **demographic and behavioral features** for deeper customer clustering.  
+- Host the dashboards on a **web platform** for real-time stakeholder access.  
 
 ---
