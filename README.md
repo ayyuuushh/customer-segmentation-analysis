@@ -44,8 +44,19 @@ The project analyzes e-commerce customer behavior to identify **key buyer segmen
 
 ```mermaid
 graph TD
-    A[Raw Transaction Data] --> B[SQL Data Cleaning]
-    B --> C[Python Analysis]
-    C --> D[Excel Dashboard Visualization]
-    D --> E[Power BI Interactive Reporting]
-    E --> F[Segmentation Insights & Strategy]
+    A[Raw Transaction Data] --> B[Python Data Cleaning & Preparation]
+    B --> C[SQL Querying & Feature Aggregation]
+    C --> D[RFM Segmentation Analysis]
+    D --> E[Excel Dashboard Visualization]
+    E --> F[Power BI Interactive Reporting]
+    F --> G[Insights & Strategic Recommendations]
+
+---
+
+### 📊 Insights Summary
+
+🏆 Top 10% of customers contributed over 40% of total revenue.
+
+⚠️ Churn-risk customers were identified through low purchase frequency and high recency scores.
+
+🎯 Insights from both Excel and Power BI dashboards supported targeted marketing campaigns and ROI optimization.
