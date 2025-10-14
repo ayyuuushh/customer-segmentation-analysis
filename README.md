@@ -40,45 +40,12 @@ The project analyzes e-commerce customer behavior to identify **key buyer segmen
 
 ---
 
-### 🧩 Workflow
+### 🧩 Workflow  
 
+```mermaid
 graph TD
-A[Raw Transaction Data] --> B[SQL Data Cleaning]
-B --> C[Python Analysis]
-C --> D[Excel Dashboard Visualization]
-D --> E[Power BI Interactive Reporting]
-E --> F[Segmentation Insights & Strategy]
-
-# ────────────────────────────────────────────────
-# 🖼️ Dashboard Previews
-# ────────────────────────────────────────────────
-# Excel Dashboard:   images/excel_dashboard.png
-# Power BI Dashboard: images/powerbi_dashboard.png
-# Python Visuals:     images/python_visuals.png
-#
-# Optional Power BI Public Link:
-# https://app.powerbi.com/view?r=your-dashboard-link
-
-# ────────────────────────────────────────────────
-# 🚀 Future Enhancements
-# ────────────────────────────────────────────────
-# • Automate RFM segmentation refresh using Power BI Dataflows.
-# • Integrate demographic & behavioral attributes for deeper clustering.
-# • Deploy dashboards to web for real-time executive analytics.
-
-# ────────────────────────────────────────────────
-# 🔖 Keywords
-# ────────────────────────────────────────────────
-# Customer Segmentation · RFM Analysis · Power BI · Excel Dashboard
-# SQL · Python · Data Visualization · Business Intelligence
-# Customer Retention · Churn Prediction · ROI Optimization · KPI Tracking
-
-# ────────────────────────────────────────────────
-# 👤 Author
-# ────────────────────────────────────────────────
-# Ayush Kumar
-# 📧 ayushkumar16072003@gmail.com
-# 🔗 LinkedIn: https://linkedin.com/in/ayyushhh
-# 🔗 GitHub:   https://github.com/ayyuuushh
-
-# ⭐ If you find this project useful, give it a star to support my work!
+    A[Raw Transaction Data] --> B[SQL Data Cleaning]
+    B --> C[Python Analysis]
+    C --> D[Excel Dashboard Visualization]
+    D --> E[Power BI Interactive Reporting]
+    E --> F[Segmentation Insights & Strategy]
