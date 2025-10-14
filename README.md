@@ -50,13 +50,21 @@ graph TD
     D --> E[Excel Dashboard Visualization]
     E --> F[Power BI Interactive Reporting]
     F --> G[Insights & Strategic Recommendations]
-
+```
 ---
 
 ### 📊 Insights Summary
 
-🏆 Top 10% of customers contributed over 40% of total revenue.
+-🏆 Top 10% of customers contributed over 40% of total revenue.
+-⚠️ Churn-risk customers were identified through low purchase frequency and high recency scores.
+-🎯 Insights from both Excel and Power BI dashboards supported targeted marketing campaigns and ROI optimization.
 
-⚠️ Churn-risk customers were identified through low purchase frequency and high recency scores.
+---
 
-🎯 Insights from both Excel and Power BI dashboards supported targeted marketing campaigns and ROI optimization.
+### 🚀 Future Enhancements
+
+-Automate RFM segmentation refresh using Python scripts or Power BI Dataflows.
+-Integrate demographic and behavioral features for deeper customer clustering.
+-Host the dashboards on a web platform for real-time stakeholder access.
+
+---
