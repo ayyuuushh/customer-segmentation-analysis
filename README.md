@@ -2,8 +2,6 @@
 
 [![Tech Stack](https://img.shields.io/badge/Tech-SQL%20%7C%20Excel%20%7C%20Power%20BI%20%7C%20Python-blue)](#)
 [![Focus](https://img.shields.io/badge/Focus-Data%20Analytics%20%7C%20Business%20Intelligence-orange)](#)
-[![Status](https://img.shields.io/badge/Status-Completed-brightgreen)](#)
-[![Date](https://img.shields.io/badge/Date-September%202023-lightgrey)](#)
 
 ---
 
