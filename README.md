@@ -20,10 +20,10 @@ The project analyzes e-commerce customer behavior to identify **key buyer segmen
 
 ### 🧰 Tech Stack  
 **Languages & Tools:**  
-- **SQL** – Data cleaning, transformation, and aggregation of transactional datasets.  
-- **Python** – Advanced data analysis and visualization (Pandas, Matplotlib, Seaborn).  
-- **Excel** – Analytical dashboard with pivot charts, slicers, and segmentation filters.  
-- **Power BI** – Interactive BI dashboard with KPIs, DAX measures, and cross-filtering for business storytelling.  
+- **Python** – Data cleaning, preprocessing, RFM segmentation, and visualization using **Pandas**, **NumPy**, **Matplotlib**, and **Seaborn**.  
+- **SQL** – Performed data querying, joins, and aggregation for analysis preparation.  
+- **Excel** – Designed analytical dashboards with pivot charts, slicers, and interactive filters for customer segmentation.  
+- **Power BI** – Built interactive business dashboards with KPIs, DAX measures, and cross-filtering to visualize customer insights and revenue patterns.  
 
 ---
 
