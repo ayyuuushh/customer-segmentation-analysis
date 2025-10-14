@@ -40,9 +40,8 @@ The project analyzes e-commerce customer behavior to identify **key buyer segmen
 
 ---
 
-### 🧩 Workflow  
+### 🧩 Workflow
 
-```mermaid
 graph TD
 A[Raw Transaction Data] --> B[SQL Data Cleaning]
 B --> C[Python Analysis]
